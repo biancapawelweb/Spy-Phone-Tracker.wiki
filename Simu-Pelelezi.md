@@ -1,0 +1,1 @@
+[Spy Phone Tracker](http://spy-cellphone.com) sends GPS location data of the cell phone every 30 minutes to control panel where the GPS data is stored and you can view data. The results are also inserted on a map for ease of use. You can also use the GPS data to help find your smart phone if it it is lost.
